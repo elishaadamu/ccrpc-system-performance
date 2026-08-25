@@ -51,16 +51,6 @@ export default function Footer() {
               <h4 className="site-footer-section-title">Plan Navigation</h4>
               <ul className="site-footer-nav-list">
                 <li>
-                  <Link href="/" className="site-footer-nav-link">
-                    Home
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/process/public-involvement" className="site-footer-nav-link">
-                    Public Involvement
-                  </Link>
-                </li>
-                <li>
                   <Link href="/data/tpm" className="site-footer-nav-link">
                     System Performance Report
                   </Link>

@@ -1,12 +1,5 @@
 export const navigation = [
   {
-    title: "Public Involvement",
-    baseUrl: "/process",
-    links: [
-      { href: "/process/public-involvement", label: "Public Involvement" },
-    ]
-  },
-  {
     title: "Appendices",
     baseUrl: "/data",
     links: [
@@ -14,3 +7,4 @@ export const navigation = [
     ]
   }
 ];
+

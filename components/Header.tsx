@@ -40,14 +40,6 @@ export default function Header() {
           <ul className="site-navbar-nav-list">
             <li>
               <Link 
-                href="/process/public-involvement"
-                className={`site-navbar-nav-link ${isPathActive('/process') ? 'is-active' : ''}`}
-              >
-                Public Involvement
-              </Link>
-            </li>
-            <li>
-              <Link 
                 href="/data/tpm"
                 className={`site-navbar-nav-link ${isPathActive('/data') ? 'is-active' : ''}`}
               >
@@ -94,25 +86,7 @@ export default function Header() {
           <ul className="site-navbar-mobile-list">
             <li>
               <Link 
-                href="/" 
-                className={`site-navbar-mobile-link ${pathname === '/' ? 'is-active' : ''}`}
-                onClick={() => setMobileMenuOpen(false)}
-              >
-                Home
-              </Link>
-            </li>
-            <li>
-              <Link 
-                href="/process/public-involvement"
-                className={`site-navbar-mobile-link ${isPathActive('/process') ? 'is-active' : ''}`}
-                onClick={() => setMobileMenuOpen(false)}
-              >
-                Public Involvement
-              </Link>
-            </li>
-            <li>
-              <Link 
-                href="/data/tpm"
+                href="/data/tpm" 
                 className={`site-navbar-mobile-link ${isPathActive('/data') ? 'is-active' : ''}`}
                 onClick={() => setMobileMenuOpen(false)}
               >
